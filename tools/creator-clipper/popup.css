@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  width: 395px;
+  margin: 0;
+  padding: 18px;
+  color: #123c31;
+  font:
+    14px/1.5 system-ui,
+    sans-serif;
+}
+header,
+.all,
+.card div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+header {
+  justify-content: space-between;
+}
+h1 {
+  font-size: 19px;
+  margin: 0;
+}
+header span {
+  background: #e0f3e9;
+  padding: 3px 10px;
+  border-radius: 16px;
+  font-weight: 650;
+}
+p {
+  color: #48655a;
+  margin: 10px 0;
+}
+input,
+button,
+textarea {
+  font: inherit;
+  color: inherit;
+  padding: 6px 8px;
+  border: 1px solid #cbdcd4;
+  border-radius: 7px;
+}
+input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: #168466;
+  margin: 0;
+}
+#author {
+  width: 75%;
+  margin-left: 12px;
+}
+.all {
+  padding: 10px 4px;
+}
+#cards {
+  max-height: 275px;
+  overflow-y: auto;
+}
+.card {
+  padding: 10px 5px;
+  border-top: 1px solid #dce6e1;
+}
+.card div + div {
+  padding: 7px 0 0 24px;
+}
+.title {
+  flex: 1;
+  min-width: 0;
+}
+input[type='number'] {
+  width: 95px;
+}
+input[type='date'] {
+  width: 130px;
+}
+a {
+  color: #17674f;
+}
+button {
+  width: 100%;
+  border: none;
+  background: #123c31;
+  color: white;
+  font-weight: 650;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+button:disabled {
+  opacity: 0.55;
+}
+textarea {
+  width: 100%;
+  margin-top: 8px;
+}

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 260" fill="#102f29" stroke="#102f29" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="dot" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <circle cx="2" cy="2" r="1.2" stroke="none"/>
+    </pattern>
+    <path id="star" d="M0-20Q2-2 15 0Q2 2 0 20Q-2 2-15 0Q-2-2 0-20Z"/>
+    <path id="hole" d="M-8-34Q0-37 8-34C14-32 7-13 0-13S-14-32-8-34Z" stroke="none"/>
+    <g id="reel">
+      <path d="M-4-47H8C69-47 69 47 8 47H-4Z"/>
+      <path d="M23-43C54-32 59 12 37 32M41-29L32-29M46-21H37M49-13H40M50-5H42M50 3H42M48 11H40M45 19H37M42 27H34" fill="none" stroke="#95e0b9" stroke-width="1.7"/>
+      <ellipse rx="43" ry="47" fill="#fffef3" stroke-width="3.5"/>
+      <ellipse rx="38.5" ry="42" fill="#95e0b9" stroke-width="1.8"/>
+      <path d="M-38 3A38.5 42 0 0 0 37 10Q7 36-38 3" fill="url(#dot)" stroke="none"/>
+      <g transform="scale(.92 1) rotate(14)">
+        <use xlink:href="#hole"/>
+        <use xlink:href="#hole" transform="rotate(60)"/>
+        <use xlink:href="#hole" transform="rotate(120)"/>
+        <use xlink:href="#hole" transform="rotate(180)"/>
+        <use xlink:href="#hole" transform="rotate(240)"/>
+        <use xlink:href="#hole" transform="rotate(300)"/>
+      </g>
+      <ellipse rx="9" ry="10" fill="#ffdc54" stroke-width="2.3"/>
+      <path d="M-2 3L2-3" stroke-width="2.5"/>
+    </g>
+    <path id="tail" d="M18 158C62 221 91 123 128 166Q142 183 135 201"/>
+    <path id="loop" d="M135 201C120 246 49 229 77 178Q98 143 165 175"/>
+  </defs>
+
+  <!-- The foreground pass of the film crosses the tail. -->
+  <g fill="none" stroke-linecap="butt">
+    <use xlink:href="#tail" stroke-width="30"/>
+    <use xlink:href="#tail" stroke-width="25" stroke="#fffef3" stroke-dasharray="4 4"/>
+    <use xlink:href="#tail" stroke-width="18"/>
+    <use xlink:href="#tail" stroke-width="14" stroke="#168466" stroke-dasharray="17 4"/>
+    <use xlink:href="#loop" stroke-width="30"/>
+    <use xlink:href="#loop" stroke-width="25" stroke="#fffef3" stroke-dasharray="4 4"/>
+    <use xlink:href="#loop" stroke-width="18"/>
+    <use xlink:href="#loop" stroke-width="14" stroke="#95e0b9" stroke-dasharray="17 4"/>
+  </g>
+  <g transform="rotate(-9 250 130)">
+    <!-- Tripod, tilt wheel and mounting plate -->
+    <path d="M202 218L167 243H185L218 222L216 249H228L233 219L268 255H285L244 211Z"/>
+    <path d="M183 239L209 220M223 245L225 225M245 221L269 247" fill="none" stroke="#95e0b9" stroke-width="2.3"/>
+    <rect x="191" y="192" width="69" height="27" rx="6" fill="#168466"/>
+    <rect x="176" y="189" width="97" height="20" rx="5" fill="#95e0b9"/>
+    <path d="M237 209H249V219H237Z"/>
+    <circle cx="224" cy="215" r="12" fill="#ffdc54"/>
+    <path d="M221 218L227 212"/>
+    <!-- Finder and case -->
+    <path d="M110 114H149V128H110Z" fill="#fffef3"/>
+    <rect x="103" y="108" width="12" height="25" rx="3"/>
+    <path d="M146 96H309L330 104Q336 106 336 113V192Q336 201 327 201H167L140 194Z" fill="#168466" stroke-width="4"/>
+    <path d="M290 96H307L329 104H299L310 195L327 201H166L145 193Z"/>
+    <rect x="133" y="94" width="176" height="101" rx="11" fill="#95e0b9" stroke-width="4"/>
+    <rect x="139" y="100" width="164" height="89" rx="6" fill="#168466" stroke-width="2"/>
+    <path d="M139 126L302 173V184Q302 189 297 189H144Q139 189 139 183Z" fill="url(#dot)" stroke="none"/>
+    <path d="M144 106H298" stroke-width="6"/>
+    <path d="M149 127H168M149 134H168M149 141H168M149 148H168M149 155H168M149 162H168"/>
+    <rect x="180" y="117" width="91" height="59" rx="10" stroke-width="2"/>
+    <rect x="177" y="114" width="91" height="59" rx="10" fill="#ffdc54"/>
+    <path d="M212 127Q212 124 215 126L244 142Q247 144 244 146L215 162Q212 164 212 160Z" stroke="none"/>
+    <circle cx="286" cy="126" r="7" fill="#fffef3" stroke-width="2.5"/>
+    <circle cx="286" cy="148" r="7" fill="#ffdc54" stroke-width="2.5"/>
+    <path d="M283 126H289M284 150L288 146" stroke-width="2"/>
+    <path d="M282 169H291M282 176H291M151 179H161" stroke="#95e0b9" stroke-width="2.4"/>
+    <use xlink:href="#reel" x="178" y="59"/>
+    <use xlink:href="#reel" x="280" y="59"/>
+    <!-- Focus rings and bell -->
+    <path d="M329 115L365 120V185L329 180C308 179 308 114 329 115Z" fill="#ffdc54" stroke-width="3.5"/>
+    <path d="M334 119C317 122 316 173 334 178M341 119C324 122 323 174 341 179M348 120C331 123 330 175 348 180" stroke-width="2.3" fill="none"/>
+    <path d="M361 115L376 117V191L361 189C337 188 338 113 361 115Z"/>
+    <path d="M362 119C342 123 342 180 362 185M369 120C349 124 349 181 369 186" fill="none" stroke="#95e0b9" stroke-width="2"/>
+    <path d="M416 104L370 121C349 129 352 177 370 186L416 210Z" fill="#168466" stroke-width="4"/>
+    <path d="M360 147C358 166 364 183 373 185L416 206L406 155Z" fill="url(#dot)" stroke="none"/>
+    <path d="M367 133L402 122L400 129L364 139Z" fill="#95e0b9" stroke="none"/>
+    <path d="M416 104L429 105V211L416 210C382 205 380 103 416 104Z" stroke-width="4"/>
+    <ellipse cx="429" cy="158" rx="27" ry="53" fill="#fffef3" stroke-width="4"/>
+    <ellipse cx="430" cy="158" rx="22" ry="46" stroke-width="2"/>
+    <ellipse cx="431" cy="158" rx="15" ry="38" fill="#168466"/>
+    <ellipse cx="434" cy="159" rx="11" ry="32" stroke="none"/>
+    <path d="M436 128L423 143L421 155L441 135ZM443 142L421 166L422 170L444 147Z" fill="#fffef3" stroke="none"/>
+    <path d="M440 176Q434 194 429 184" fill="none" stroke="#95e0b9" stroke-width="2.6"/>
+  </g>
+  <g fill="#ffdc54" stroke-width="2.5">
+    <use xlink:href="#star" x="74" y="70"/>
+    <use xlink:href="#star" x="383" y="44"/>
+    <use xlink:href="#star" transform="translate(405 216) scale(.73)"/>
+  </g>
+  <use xlink:href="#star" transform="translate(100 42) scale(.46)"/>
+  <path d="M43 125L71 118M68 134L89 127M51 141L57 139M455 71L474 47M467 84L492 74M359 219L369 229M323 229H345M306 239H331" fill="none"/>
+</svg>

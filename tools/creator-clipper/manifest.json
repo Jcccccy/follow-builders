@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "开拍 · 博主作品摘录",
+  "version": "1.0.0",
+  "description": "在小红书或抖音博主主页核对已显示的作品，复制到开拍选题台。",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "摘录当前博主的作品",
+    "default_popup": "popup.html"
+  }
+}

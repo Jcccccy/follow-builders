@@ -1,6 +1,12 @@
 **English** | [中文](README.zh-CN.md)
 
-# Follow Builders, Not Influencers
+# Follow Builders · 开拍
+
+A personal Chinese-language short-video planner. Start with a builder update, AI news, a creator post or your own idea. Check the original evidence, draft a hook and three shots, then track the video through publication.
+
+Run `node scripts/topics/serve.js` from the repository root with Node.js 20+ and open [the planner](http://127.0.0.1:4786). No API keys or package installation required. Personal data stays in the current browser. [中文使用说明](scripts/topics/README.md) · [Optional creator clipper](tools/creator-clipper/README.md)
+
+## Original builders digest
 
 An AI-powered digest that tracks the top builders in AI — researchers, founders, PMs,
 and engineers who are actually building things — and delivers curated summaries of

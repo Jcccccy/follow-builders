@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "generate-feed": "node generate-feed.js",
-    "prepare-digest": "node prepare-digest.js"
+    "prepare-digest": "node prepare-digest.js",
+    "topics": "node topics/serve.js",
+    "test:topics": "node --test topics/*.test.js ../tools/creator-clipper/*.test.mjs"
   },
   "dependencies": {
     "dotenv": "^16.4.0",

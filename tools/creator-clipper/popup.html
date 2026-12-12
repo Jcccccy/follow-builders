@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <title>博主作品摘录</title>
+  <link rel="stylesheet" href="popup.css" />
+  <header>
+    <h1>博主作品摘录</h1>
+    <span>开拍</span>
+  </header>
+  <p id="status" role="status">正在读取当前博主主页上已显示的作品…</p>
+  <form hidden>
+    <label>博主昵称<input id="author" type="text" placeholder="请核对博主昵称" required /></label>
+    <label class="all"><input type="checkbox" id="all" checked />全选</label>
+    <div id="cards"></div>
+    <button id="copy">复制作品</button>
+    <textarea readonly hidden aria-label="可手动复制的 JSON"></textarea>
+  </form>
+  <template>
+    <div class="card">
+      <div>
+        <input type="checkbox" checked aria-label="选择作品" /><input class="title" aria-label="作品标题" />
+      </div>
+      <div>
+        <input type="number" min="0" placeholder="赞数未知" aria-label="点赞数" />赞<input
+          type="date"
+          aria-label="发布日期"
+        /><a target="_blank" rel="noreferrer">原帖</a>
+      </div>
+    </div>
+  </template>
+  <script type="module" src="popup.mjs"></script>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7f9f7" />
+    <meta name="referrer" content="no-referrer" />
+    <title>开拍 · AI 选题台</title>
+    <link rel="icon" href="./camera.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <button class="brand" data-act="home" aria-label="开拍首页">
+          <svg width="40" height="40" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+            <path d="M4 15h34v18a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z" fill="#114536" />
+            <path
+              d="M17 20.5v12l11-6Z"
+              fill="#ffdf67"
+              stroke="#ffdf67"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <g transform="rotate(-12 5 13)">
+              <rect x="4" y="5" width="34" height="8" rx="2" fill="#148462" />
+              <path d="m12 5-5 8m15-8-5 8m15-8-5 8" stroke="white" stroke-width="3" />
+            </g></svg
+          >开拍
+        </button>
+        <nav aria-label="主导航" id="nav"></nav>
+        <div class="actions" id="actions"></div>
+      </div>
+    </header>
+    <main class="wrap" id="main"><p class="muted">正在整理选题…</p></main>
+    <dialog id="panel" aria-labelledby="panel-title"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
